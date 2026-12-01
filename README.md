@@ -1,4 +1,5 @@
 # Calculadora Básica en Java
+[![Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org)   
 
 Una calculadora de consola que permite realizar las cuatro operaciones básicas: suma, resta, multiplicación y división.
 
@@ -39,4 +40,8 @@ El resultado es: 3.3333333333333335
 ```
 calculadora-basica-java/
 ├── Calculadora.java
-└── README.md   
+└── README.md
+```
+## Licencia
+
+Este proyecto está bajo la [Unlicense](https://unlicense.org).   
