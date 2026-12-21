@@ -21,16 +21,24 @@ public class Calculadora {
         return a / b;
     }
 
+    public static double potencia(double a, double b) {
+        if (a < 0 && b != Math.floor(b)) {
+            throw new ArithmeticException("Error: Base negativa no admite exponente fraccionario.");
+        }
+        return Math.pow(a, b);
+    }
+
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+		Scanner scanner = new Scanner(System.in);
+
         
         System.out.print("Ingresa el primer número: ");
-        double num1 = scanner.nextDouble();
+		double num1 = scanner.nextDouble();
         
         System.out.print("Ingresa el segundo número: ");
-        double num2 = scanner.nextDouble();
+		double num2 = scanner.nextDouble();
         
-        System.out.print("Elige la operación (+, -, *, /): ");
+        System.out.print("Elige la operación (+, -, *, /, ^): ");
         String operacion = scanner.next();
         
         double resultado = 0;
@@ -54,9 +62,17 @@ public class Calculadora {
                     error = true;
                 }
                 break;
+            case "^":
+                try {
+                    resultado = potencia(num1, num2);
+                } catch (ArithmeticException e) {
+                    System.out.println(e.getMessage());
+                    error = true;
+                }
+                break;
             default:
-                System.out.println("Operación no válida.");
-                error = true;
+         		System.out.println("Operación no valida.");
+				error = true;
                 break;
         }
 
@@ -66,4 +82,4 @@ public class Calculadora {
         
         scanner.close();
     }
-}   
+}
