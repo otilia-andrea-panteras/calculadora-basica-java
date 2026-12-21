@@ -1,12 +1,12 @@
 # Calculadora Básica en Java
 [![Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](https://unlicense.org)   
 
-Una calculadora de consola que permite realizar las cuatro operaciones básicas: suma, resta, multiplicación y división.
+Una calculadora de consola que permite realizar las cinco operaciones básicas: suma, resta, multiplicación, división y potencia.
 
 ## Características
 
-- ✅ Suma, resta, multiplicación y división
-- ✅ Manejo de errores (división por cero, operación inválida)
+- ✅ Suma, resta, multiplicación, división y potencia.
+- ✅ Manejo de errores (división por cero, potencia con base negativa y exponente fraccionario, operación inválida)
 - ✅ Sin dependencias externas
 
 ## Requisitos
@@ -26,7 +26,7 @@ java Calculadora
 ## Uso
 1. Ingresá el primer número.
 1. Ingresá el segundo número.
-1. Elegí la operación: +, -, * o /.
+1. Elegí la operación: +, -, *, / o ^.
 1. Se mostrará el resultado.
 
 ## Ejemplo
